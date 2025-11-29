@@ -8,7 +8,7 @@ import io
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 # 2. Configure API (Replace 'YOUR_NEW_KEY' with a fresh key)
-genai.configure(api_key="AIzaSyD6NoWRpt-VVVcOp15mygopO7Ea1fIoXK4") 
+genai.configure(api_key="") 
 
 try:
     # 3. FIX MODEL NAME: Currently, it is 'gemini-1.5-flash', not 2.5
